@@ -1,3 +1,5 @@
+> **This repository has moved.** `logform` is developed in [winston_logger_rs](https://github.com/ifeanyi-ugwu/winston_logger_rs/tree/main/logform). Open issues and pull requests there.
+
 # `logform`
 
 ![Crates.io](https://img.shields.io/crates/v/logform)
